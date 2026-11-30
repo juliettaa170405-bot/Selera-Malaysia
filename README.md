@@ -26,9 +26,9 @@ Selera Malaysia is a Malaysian food ordering website designed to introduce and s
 | Team Member | Student ID | Task / Contribution |
 |---|---|---|
 | DIANDRA JULIETTA | 25100963 | Develop JavaScript |
-| Member 2 | Student ID | Task |
-| Member 3 | Student ID | Task |
-| Member 4 | Student ID | Task |
+| UMAI | 26101003 | Content, Assets & Quality Assurance |
+| ZARIF | 26101010 | Project Planner & HMTL Developer |
+| SUFI | 26101016 | UI/UX Designer & CSS Developer |
 
 *Team member information and task division will be updated as contributions are confirmed.*
 
